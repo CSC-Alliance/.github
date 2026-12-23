@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="504" viewBox="0 0 1200 504" role="img" aria-labelledby="title desc">
+<title id="title">WS reference architecture</title>
+<desc id="desc">Leaderboards, Arbi and EELOG sit alongside the linked Item, Relic and Price sites. WS Core routes events and reconciles identities across the underlying datasets.</desc>
+<defs>
+ <clipPath id="canvas"><rect width="1200" height="504" rx="25"/></clipPath>
+ <linearGradient id="edge"><stop stop-color="#68ddff"/><stop offset=".3" stop-color="#508acc"/><stop offset=".6" stop-color="#8179e8"/><stop offset="1" stop-color="#e2adff"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#deefff" stop-opacity=".08"/><stop offset=".5" stop-color="#ccdeff" stop-opacity=".016"/><stop offset="1" stop-color="#6075ff" stop-opacity=".065"/></linearGradient>
+ <linearGradient id="metal"><stop stop-color="#0e2438"/><stop offset=".46" stop-color="#151c34"/><stop offset="1" stop-color="#241b39"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#4c78ff" stop-opacity=".38"/><stop offset="1" stop-color="#2d3090" stop-opacity="0"/></radialGradient>
+ <radialGradient id="left"><stop stop-color="#17bde9" stop-opacity=".17"/><stop offset="1" stop-color="#1a86c7" stop-opacity="0"/></radialGradient>
+ <radialGradient id="right"><stop stop-color="#a370fe" stop-opacity=".21"/><stop offset="1" stop-color="#663bc9" stop-opacity="0"/></radialGradient>
+ <pattern id="grain" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".8" fill="#8292b8" opacity=".23"/></pattern>
+ <style>
+ text{font-family:'Segoe UI',Arial,sans-serif;fill:#f2f6ff;text-anchor:middle}
+ .mono{font-family:Consolas,'Liberation Mono',monospace;font-weight:500;font-size:19px;letter-spacing:2.7px}
+ .site{font-size:26px;font-weight:600}.base{font-size:23px;fill:#c7d4e8;font-weight:500}.narrow{display:none}
+ @media(max-width:650px){.wide{display:none}.narrow{display:inline}.mono{font-size:27px;letter-spacing:1px}.site,.base{font-size:32px}}
+ @media(prefers-reduced-motion:no-preference){.current{animation:transit 5s linear infinite}.rise{animation-direction:reverse}.signal{animation:transit 3.8s linear infinite}@keyframes transit{to{stroke-dashoffset:-174}}}
+ </style>
+</defs>
+<g clip-path="url(#canvas)">
+<rect width="1200" height="504" fill="#080d19"/>
+<ellipse cx="238" cy="80" rx="443" ry="258" fill="url(#left)"/><ellipse cx="1000" cy="68" rx="450" ry="277" fill="url(#right)"/>
+<ellipse cx="600" cy="317" rx="505" ry="210" fill="url(#glow)"/>
+<rect width="1200" height="504" fill="url(#grain)"/>
+<rect x="29" y="28" width="557" height="187" rx="18" fill="url(#glass)" stroke="#e9efff" stroke-opacity=".155" stroke-width="1.6"/>
+ <path d="M59 29h497" stroke="#85e4ff" opacity=".19"/>
+ <text class="mono" x="307" y="71" style="fill:#85e4ff">COMPETITION &amp; ANALYSIS</text>
+<rect x="614" y="28" width="557" height="187" rx="18" fill="url(#glass)" stroke="#e9efff" stroke-opacity=".155" stroke-width="1.6"/>
+ <path d="M644 29h497" stroke="#c3adff" opacity=".19"/>
+ <text class="mono" x="892" y="71" style="fill:#c3adff">LINKED ECONOMY</text>
+<g transform="translate(133 121)"><path d="M15 8H49V23Q49 41 32 41T15 23ZM15 12H5V17Q5 30 16 30M49 12H59V17Q59 30 48 30M32 41V52M23 55H41M25 55V52H39V55M25 22L31 28 40 18" transform="scale(.78) translate(-32 -32)" stroke="#85e4ff" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <text class="site wide" y="65">Leaderboards</text><text class="site narrow" y="65">Rankings</text></g>
+<g fill="none" stroke="#85e4ff"><path d="M133 215V255q0 12 12 12H387q12 0 12 12V291" stroke-width="1.4" stroke-opacity=".42"/><path class="current" style="animation-delay:-0.00s" d="M133 215V255q0 12 12 12H387q12 0 12 12V291" stroke-width="2.4" stroke-dasharray="17 157" stroke-linecap="round"/></g>
+<g fill="#85e4ff"><circle cx="133" cy="215" r="8" opacity=".15"/><circle cx="133" cy="215" r="3.5"/></g><g transform="translate(307 121)"><path d="M32 4 56 18V46L32 60 8 46V18ZM8 18 32 32 56 18M32 32V60M20 11 44 25V39L32 46 20 39V25L44 11" transform="scale(.78) translate(-32 -32)" stroke="#85e4ff" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <text class="site" y="65">Arbi</text></g>
+<g fill="none" stroke="#85e4ff"><path d="M307 215V242q0 12 12 12H447q12 0 12 12V291" stroke-width="1.4" stroke-opacity=".42"/><path class="current" style="animation-delay:-0.73s" d="M307 215V242q0 12 12 12H447q12 0 12 12V291" stroke-width="2.4" stroke-dasharray="17 157" stroke-linecap="round"/></g>
+<g fill="#85e4ff"><circle cx="307" cy="215" r="8" opacity=".15"/><circle cx="307" cy="215" r="3.5"/></g><g transform="translate(481 121)"><path d="M4 28V36M12 20V44M20 9V55M28 23V41M36 16V48M44 5V59M52 21V43M60 29V35" transform="scale(.78) translate(-32 -32)" stroke="#85e4ff" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <text class="site" y="65">EELOG</text></g>
+<g fill="none" stroke="#85e4ff"><path d="M481 215V229q0 12 12 12H502q12 0 12 12V291" stroke-width="1.4" stroke-opacity=".42"/><path class="current" style="animation-delay:-1.46s" d="M481 215V229q0 12 12 12H502q12 0 12 12V291" stroke-width="2.4" stroke-dasharray="17 157" stroke-linecap="round"/></g>
+<g fill="#85e4ff"><circle cx="481" cy="215" r="8" opacity=".15"/><circle cx="481" cy="215" r="3.5"/></g><g transform="translate(718 121)"><path d="M32 4 58 17 32 30 6 17ZM6 31 32 44 58 31M6 45 32 58 58 45" transform="scale(.78) translate(-32 -32)" stroke="#c3adff" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <text class="site" y="65">Item</text></g>
+<g fill="none" stroke="#c3adff"><path d="M718 215V229q0 12 -12 12H698q-12 0 -12 12V291" stroke-width="1.4" stroke-opacity=".42"/><path class="current rise" style="animation-delay:-2.19s" d="M718 215V229q0 12 -12 12H698q-12 0 -12 12V291" stroke-width="2.4" stroke-dasharray="17 157" stroke-linecap="round"/></g>
+<g fill="#c3adff"><circle cx="718" cy="215" r="8" opacity=".15"/><circle cx="718" cy="215" r="3.5"/></g><g transform="translate(892 121)"><path d="M32 3 54 18 59 37 32 61 5 37 10 18ZM32 3 19 23 32 61 45 23ZM10 18 19 23H45L54 18M5 37 19 23M59 37 45 23" transform="scale(.78) translate(-32 -32)" stroke="#c3adff" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <text class="site" y="65">Relic</text></g>
+<path d="M762 121h86" fill="none" stroke="#c3adff" stroke-width="1.5" stroke-dasharray="2 5" opacity=".62"/><path class="signal" d="M762 121h86" fill="none" stroke="#c3adff" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 57"/><g fill="#c3adff"><circle cx="805" cy="121" r="8" opacity=".15"/><circle cx="805" cy="121" r="3.5"/></g><g fill="none" stroke="#c3adff"><path d="M892 215V242q0 12 -12 12H753q-12 0 -12 12V291" stroke-width="1.4" stroke-opacity=".42"/><path class="current rise" style="animation-delay:-2.92s" d="M892 215V242q0 12 -12 12H753q-12 0 -12 12V291" stroke-width="2.4" stroke-dasharray="17 157" stroke-linecap="round"/></g>
+<g fill="#c3adff"><circle cx="892" cy="215" r="8" opacity=".15"/><circle cx="892" cy="215" r="3.5"/></g><g transform="translate(1066 121)"><path d="M10 23V16M10 45V53M5 23H15V45H5ZM32 5V15M32 36V44M27 15H37V36H27ZM54 21V30M54 51V59M49 30H59V51H49Z" transform="scale(.78) translate(-32 -32)" stroke="#c3adff" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <text class="site" y="65">Price</text></g>
+<path d="M936 121h86" fill="none" stroke="#c3adff" stroke-width="1.5" stroke-dasharray="2 5" opacity=".62"/><path class="signal" d="M936 121h86" fill="none" stroke="#c3adff" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 57"/><g fill="#c3adff"><circle cx="979" cy="121" r="8" opacity=".15"/><circle cx="979" cy="121" r="3.5"/></g><g fill="none" stroke="#c3adff"><path d="M1066 215V255q0 12 -12 12H813q-12 0 -12 12V291" stroke-width="1.4" stroke-opacity=".42"/><path class="current rise" style="animation-delay:-3.65s" d="M1066 215V255q0 12 -12 12H813q-12 0 -12 12V291" stroke-width="2.4" stroke-dasharray="17 157" stroke-linecap="round"/></g>
+<g fill="#c3adff"><circle cx="1066" cy="215" r="8" opacity=".15"/><circle cx="1066" cy="215" r="3.5"/></g><g fill="none" stroke="#85e4ff"><path d="M435 364V374q0 11 -11 11H173q-11 0 -11 11V429" stroke-width="1.4" stroke-opacity=".42"/><path class="current rise" style="animation-delay:-0s" d="M435 364V374q0 11 -11 11H173q-11 0 -11 11V429" stroke-width="2.4" stroke-dasharray="17 157" stroke-linecap="round"/></g>
+<g fill="#85e4ff"><circle cx="162" cy="429" r="8" opacity=".15"/><circle cx="162" cy="429" r="3.5"/></g><text class="base" x="162" y="472">Run archive</text>
+<g fill="none" stroke="#85e4ff"><path d="M545 364V394q0 11 -11 11H465q-11 0 -11 11V429" stroke-width="1.4" stroke-opacity=".42"/><path class="current rise" style="animation-delay:-0.86s" d="M545 364V394q0 11 -11 11H465q-11 0 -11 11V429" stroke-width="2.4" stroke-dasharray="17 157" stroke-linecap="round"/></g>
+<g fill="#85e4ff"><circle cx="454" cy="429" r="8" opacity=".15"/><circle cx="454" cy="429" r="3.5"/></g><text class="base" x="454" y="472">Asset Registry</text>
+<g fill="none" stroke="#c3adff"><path d="M655 364V394q0 11 11 11H735q11 0 11 11V429" stroke-width="1.4" stroke-opacity=".42"/><path class="current rise" style="animation-delay:-1.72s" d="M655 364V394q0 11 11 11H735q11 0 11 11V429" stroke-width="2.4" stroke-dasharray="17 157" stroke-linecap="round"/></g>
+<g fill="#c3adff"><circle cx="746" cy="429" r="8" opacity=".15"/><circle cx="746" cy="429" r="3.5"/></g><text class="base" x="746" y="472">Relic Data</text>
+<g fill="none" stroke="#c3adff"><path d="M765 364V374q0 11 11 11H1027q11 0 11 11V429" stroke-width="1.4" stroke-opacity=".42"/><path class="current rise" style="animation-delay:-2.58s" d="M765 364V374q0 11 11 11H1027q11 0 11 11V429" stroke-width="2.4" stroke-dasharray="17 157" stroke-linecap="round"/></g>
+<g fill="#c3adff"><circle cx="1038" cy="429" r="8" opacity=".15"/><circle cx="1038" cy="429" r="3.5"/></g><text class="base" x="1038" y="472">Price Data</text>
+<rect x="152" y="288" width="896" height="76" rx="19" fill="url(#metal)" stroke="url(#edge)" stroke-width="1.8"/>
+<rect x="155" y="291" width="890" height="70" rx="17" fill="url(#glass)" stroke="#fff" stroke-opacity=".12"/>
+<g class="wide"><path d="m200 326 14-15h17l14 15-14 15h-17Zm0 0h45m-31-15 17 30m0-30-17 30" fill="none" stroke="#98e3ff" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="335" y="336" font-size="29" font-weight="650">WS Core</text>
+<path d="M431 307v38" stroke="#95a4ca" stroke-opacity=".4"/>
+<text x="731" y="333" class="mono" style="fill:#cedaf4;letter-spacing:1px;font-size:19px">EVENT ROUTING · IDENTITY · SNAPSHOT ISOLATION</text></g>
+<text x="600" y="339" font-size="38" font-weight="600" class="narrow">WS Core</text>
+</g><rect x="1" y="1" width="1198" height="502" rx="24" fill="none" stroke="#e7efff" stroke-opacity=".12" stroke-width="2"/>
+</svg>
